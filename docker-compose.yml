@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  crawl4ai:
+    image: 'reworkd/crawl4ai:latest'
+    restart: unless-stopped
+    environment:
+      - API_KEY=${API_KEY}
+    ports:
+      - "8080"
